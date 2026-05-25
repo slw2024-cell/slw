@@ -1,6 +1,6 @@
 # direct
 requests
-openai>1.0.0
+openai>=2.38.0
 anthropic
 colorlog~=6.6.0
 aiocqhttp
